@@ -1,4 +1,4 @@
-   fo---
+---
 title: My Publications
 permalink: /mypubs/
 ---
