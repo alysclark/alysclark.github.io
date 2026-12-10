@@ -5,6 +5,8 @@ permalink: /mypubs/
 
 # My Journal Articles
 
+1. Li, R., Clark, A. R., Tawhai, M. H., Burrowes, K. S. Bridging organ and micro-scale processes in the lung: A model of ventilation, surfactant dynamics, and lymphatic flow applied to ARDS. Annals of Biomedical Engineering. **2026**. In press.
+
 1. Hussan, J. R., Means, S. A., Hunter, P. J., **Clark, A. R.** A Computational Functional Tissue Unit of the Human Myometrium for In Silico Study of Gestational Excitability and Pathophysiology. Journal of the Royal Society Interface. **2026**. In press.
 
 1. Wijenayaka, S., Trew, M., **Clark, A. R.**, Avci, R., Cheng, L. K., Du, P.  Continously‐resolved 3D Organisation of Rat Stomach Musculature. Journal of Morphology. **2026**. In Press.
